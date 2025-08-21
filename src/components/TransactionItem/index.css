@@ -1,0 +1,31 @@
+.transaction-item {
+  margin: 0px;
+  padding: 0px;
+}
+.transaction-details {
+  width: 420px;
+  display: flex;
+  justify-content: space-between;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #d7dfe9;
+  padding: 5px;
+  border-top: none;
+  margin: 0p;
+}
+.text {
+  font-family: 'Roboto';
+  font-size: 13px;
+  color: #7e858e;
+  width: 100px;
+}
+.delete-btn {
+  background-color: transparent;
+  width: 100px;
+  border-style: none;
+  outline: none;
+  cursor: pointer;
+}
+.delete-img {
+  height: 16px;
+}

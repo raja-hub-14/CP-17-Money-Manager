@@ -1,0 +1,132 @@
+.money-mangager-app {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  height: 100vh;
+  background-color: #ffffff;
+  padding: 45px;
+  width: 100%;
+}
+.user-profile-card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  background-size: cover;
+  width: 75%;
+  padding: 15px;
+  border-radius: 20px;
+}
+.profile-name {
+  font-family: 'Roboto';
+  font-size: 25px;
+  color: #475569;
+}
+.card-description {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #475569;
+}
+.app-name {
+  color: #0b69ff;
+  font-size: 15px;
+}
+
+.transaction-section {
+  display: flex;
+  justify-content: space-between;
+  width: 75%;
+}
+.transaction-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-color: #d7dfe9;
+  border-radius: 5px;
+  border-style: solid;
+  border-width: 1px;
+}
+.transaction-form {
+  display: flex;
+  flex-direction: column;
+}
+.transaction-card-heading {
+  font-family: 'Roboto';
+  font-size: 17px;
+  color: #475569;
+}
+.label {
+  font-family: 'Roboto';
+  font-size: 13px;
+  color: #7e858e;
+  margin-top: 12px;
+}
+.input {
+  font-family: 'Roboto';
+  font-size: 13px;
+  color: #475569;
+  padding: 4px;
+  padding-left: 4px;
+  width: 300px;
+  height: 28px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d7dfe9;
+  border-radius: 5px;
+  outline: none;
+  margin-top: 3px;
+}
+.add-transaction-btn {
+  font-family: 'Roboto';
+  font-size: 13px;
+  height: 28px;
+  max-width: 80px;
+  border-style: none;
+  outline: none;
+  cursor: pointer;
+  background-color: #0b69ff;
+  color: #ffffff;
+  border-radius: 5px;
+  margin-top: 12px;
+}
+
+.transaction-history {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d7dfe9;
+  border-radius: 5px;
+}
+.history-card-heading {
+  font-family: 'Roboto';
+  font-size: 17px;
+  color: #475569;
+}
+.history-list-items {
+  display: flex;
+  flex-direction: column;
+}
+.header-section {
+  width: 420px;
+  display: flex;
+  justify-content: space-between;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #d7dfe9;
+  padding: 5px;
+}
+.heading {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #475569;
+  width: 100px;
+}
+.history-list-container {
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+  margin: 0px;
+  padding: 0px;
+}
+.header {
+}
