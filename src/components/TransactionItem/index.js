@@ -4,9 +4,9 @@ const TransactionItem = props => {
   const {eachTransaction, onDelete, transactionTypeOptions} = props
   const {id, title, amount, type} = eachTransaction
 
-  const displayText = transactionTypeOptions.find(
+  const {displayText} = transactionTypeOptions.find(
     transaction => transaction.optionId === type,
-  ).displayText
+  )
 
   const onDeleteTransaction = () => {
     onDelete(id)
