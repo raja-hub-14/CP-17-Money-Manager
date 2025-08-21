@@ -61,12 +61,12 @@ class MoneyManager extends Component {
   calculateBalance = () => {
     const {transactions} = this.state
     const income = transactions
-      .filter(t => t.type === 'INCOME')
-      .reduce((sum, t) => sum + t.amount, 0)
+      .filter(eachTran => eachTran.type === 'INCOME')
+      .reduce((sum, eachTran) => sum + eachTran.amount, 0)
 
     const expenses = transactions
-      .filter(t => t.type === 'EXPENSES')
-      .reduce((sum, t) => sum + t.amount, 0)
+      .filter(eachTran => eachTran.type === 'EXPENSES')
+      .reduce((sum, eachTran) => sum + eachTran.amount, 0)
 
     return {
       balance: income - expenses,
@@ -153,7 +153,7 @@ class MoneyManager extends Component {
                     <p className="heading">Title</p>
                     <p className="heading">Amount</p>
                     <p className="heading">Type</p>
-                    <p className="heading"></p>
+                    <p className="heading" />
                   </div>
                   {transactions.map(eachTransaction => (
                     <TransactionItem
